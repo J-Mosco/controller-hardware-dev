@@ -4,4 +4,4 @@
 
 ### 👉 [Open the interactive 3D view](https://j-mosco.github.io/controller-hardware-dev/)
 
-See how the boards fit together, right in your browser. Drag to rotate, scroll to zoom, and click a board's label to see what it does. Nothing to install.
+See how the boards fit together, right in your browser. Point at any board, or tap it on a phone, to see what it does, what its parts cost, and download its design files. Nothing to install.
