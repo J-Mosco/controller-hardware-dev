@@ -17,4 +17,4 @@ The board geometry was converted to simplified 3D meshes and arranged into an as
 
 ## Source
 
-`source/` holds the page's code. To rebuild `index.html`: `cd source && npm install && npm run build`. `board-data.mjs` is the script that made the files in `boards/` from KiCad exports; it is included for reference.
+`source/` holds the page's code. To rebuild `index.html`: `cd source && npm install && npm run build`. `nets.py` and `board-data.mjs` made the files in `boards/` from KiCad; they are included for reference.
