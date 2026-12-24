@@ -1,0 +1,13 @@
+{
+  "name": "Main backplane",
+  "what": "Signal hub. Every other board connects through it.",
+  "layout": "finished",
+  "size": "48 × 97 mm",
+  "layers": 4,
+  "parts": 33,
+  "parts_cost_usd": 5.19,
+  "parts_without_price": 0,
+  "prices_checked": "2026-12-24",
+  "kicad_project": "kicad/Main Mezzanine Backplane.kicad_pro",
+  "view": "https://j-mosco.github.io/controller-hardware-dev/#main"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "16x card",
+  "what": "Starting point for making your own plug-in card.",
+  "layout": "finished",
+  "size": "85 × 100 mm",
+  "layers": 4,
+  "parts": 42,
+  "parts_cost_usd": 13.75,
+  "parts_without_price": 1,
+  "prices_checked": "2026-12-24",
+  "kicad_project": "kicad/16x Card Module.kicad_pro",
+  "view": "https://j-mosco.github.io/controller-hardware-dev/#c2"
+}

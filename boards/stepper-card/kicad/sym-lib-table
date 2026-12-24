@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "D1213A-04S-7")(type "KiCad")(uri "${KIPRJMOD}/../../../shared/symbols/D1213A-04S-7.kicad_sym")(options "")(descr ""))
+)

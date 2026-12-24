@@ -1,0 +1,13 @@
+{
+  "name": "Jumper, up 16",
+  "what": "Links one board to the next and shifts the signals by 16.",
+  "layout": "finished",
+  "size": "33 × 34.5 mm",
+  "layers": 4,
+  "parts": 2,
+  "parts_cost_usd": 2.58,
+  "parts_without_price": 0,
+  "prices_checked": "2026-12-24",
+  "kicad_project": "kicad/Mezzanine Jumper up16.kicad_pro",
+  "view": "https://j-mosco.github.io/controller-hardware-dev/#j2"
+}

@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "footprints")(type "KiCad")(uri "${KIPRJMOD}/../../../shared/footprints")(options "")(descr ""))
+  (lib (name "EO logos")(type "KiCad")(uri "${KIPRJMOD}/../../../shared/footprints/EO logos.pretty")(options "")(descr ""))
+)

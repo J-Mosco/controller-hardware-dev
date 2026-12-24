@@ -1,0 +1,17 @@
+# Jumper, 16 mm
+
+Links one board to the next.
+
+[![Jumper, 16 mm](preview.png)](https://j-mosco.github.io/controller-hardware-dev/#j1)
+
+**[Open in 3D](https://j-mosco.github.io/controller-hardware-dev/#j1)**
+
+| | |
+|---|---|
+| Layout | Draft, not ready to order |
+| Size | 25 × 34.5 mm, 4 layers |
+| Parts | 2, $2.58 |
+
+- `kicad/`: the design. Open the `.kicad_pro` file in KiCad 10.
+- `parts.csv`: shopping list
+- `board.json`: the facts above, for scripts

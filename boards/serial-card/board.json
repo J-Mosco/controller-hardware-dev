@@ -1,0 +1,13 @@
+{
+  "name": "Serial card",
+  "what": "Plug-in card with 8 encoder ports.",
+  "layout": "finished",
+  "size": "85 × 100 mm",
+  "layers": 4,
+  "parts": 562,
+  "parts_cost_usd": 79.16,
+  "parts_without_price": 0,
+  "prices_checked": "2026-12-24",
+  "kicad_project": "kicad/Serial Module.kicad_pro",
+  "view": "https://j-mosco.github.io/controller-hardware-dev/#c1"
+}

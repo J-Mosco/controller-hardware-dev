@@ -1,0 +1,13 @@
+{
+  "name": "MiYR interface",
+  "what": "Powers the controller and holds the Z-Turn computer.",
+  "layout": "finished",
+  "size": "81.4 × 100 mm",
+  "layers": 4,
+  "parts": 110,
+  "parts_cost_usd": 12.46,
+  "parts_without_price": 11,
+  "prices_checked": "2026-12-24",
+  "kicad_project": "kicad/Modular MiYR interface.kicad_pro",
+  "view": "https://j-mosco.github.io/controller-hardware-dev/#mod"
+}

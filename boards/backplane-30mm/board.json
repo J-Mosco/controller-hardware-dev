@@ -1,0 +1,13 @@
+{
+  "name": "Backplane, 30 mm",
+  "what": "Holds one plug-in card. Wide version.",
+  "layout": "draft",
+  "size": "42 × 82.9 mm",
+  "layers": 4,
+  "parts": 4,
+  "parts_cost_usd": 3.15,
+  "parts_without_price": 0,
+  "prices_checked": "2026-12-24",
+  "kicad_project": "kicad/Mezzanine Backplane 30mm.kicad_pro",
+  "view": "https://j-mosco.github.io/controller-hardware-dev/#b1"
+}
