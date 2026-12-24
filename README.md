@@ -15,6 +15,8 @@ The board geometry was converted to simplified 3D meshes and arranged into an as
 
 `boards/` holds the viewer data: PCB layers as vector shapes and parts as 3D meshes, compressed.
 
+`sch/` holds the schematics, one file per sheet. The Z-Turn schematic is MYiR's own.
+
 ## Source
 
-`source/` holds the page's code. To rebuild `index.html`: `cd source && npm install && npm run build`. `nets.py` and `board-data.mjs` made the files in `boards/` from KiCad; they are included for reference.
+`source/` holds the page's code. To rebuild `index.html`: `cd source && npm install && npm run build`. `nets.py`, `board-data.mjs` and `schematics.mjs` made the files in `boards/` and `sch/` from KiCad; they are included for reference.
